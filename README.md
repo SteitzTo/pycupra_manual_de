@@ -1,3 +1,5 @@
+REBOSITORY IS DEPRICATED AND CLOSED !
+
 # Anleitung für pycupra
 
 Vollständige Installation von pycupra von [WulfgarW](https://github.com/WulfgarW/pycupra) um Cupra/Seat Fahrzeuge ab zu fragen.
